@@ -1,0 +1,20 @@
+# Node and build artifacts
+node_modules/
+dist/
+build/
+*.log
+
+# Environment files
+.env*
+!.env.example
+
+# Supabase local state
+.supabase/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.idea/
+.vscode/

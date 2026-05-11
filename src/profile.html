@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile | CVision</title>
+  </head>
+  <body class="bg-slate-950 text-slate-100 selection:bg-cyan-500/30">
+    <main class="relative min-h-screen overflow-hidden px-4 py-8 sm:px-8">
+      <!-- Background Effects -->
+      <div class="pointer-events-none absolute inset-0 mix-blend-screen" aria-hidden="true">
+        <div class="absolute -top-20 -left-20 h-[500px] w-[500px] rounded-full bg-cyan-500/10 blur-[120px] animate-blob"></div>
+        <div class="absolute bottom-[-100px] right-[-100px] h-[500px] w-[500px] rounded-full bg-emerald-500/10 blur-[120px] animate-blob" style="animation-delay: 2s;"></div>
+        <div class="absolute inset-0 bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:32px_32px]"></div>
+      </div>
+
+      <div class="relative z-10 mx-auto w-full max-w-5xl space-y-6 animate-fade-in">
+        <header id="appbar-root"></header>
+
+        <div class="grid gap-6 md:grid-cols-[1fr_2fr]">
+          <!-- Sidebar / Profile Widget -->
+          <aside class="rounded-[2.5rem] border border-white/10 bg-slate-900/60 p-8 shadow-2xl shadow-cyan-900/20 backdrop-blur-2xl flex flex-col items-center justify-center text-center animate-slide-up" style="animation-delay: 0.1s;">
+            <div class="relative mb-6">
+              <div class="h-32 w-32 rounded-full border-4 border-cyan-500/30 bg-gradient-to-tr from-cyan-900 to-slate-800 p-1 shadow-lg shadow-cyan-500/20 overflow-hidden flex items-center justify-center">
+                <svg class="h-16 w-16 text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                </svg>
+              </div>
+              <div class="absolute bottom-1 right-1 h-6 w-6 rounded-full border-2 border-slate-900 bg-emerald-500 animate-pulse"></div>
+            </div>
+            
+            <h2 class="text-2xl font-bold text-white tracking-wide">My Account</h2>
+            <p class="mt-1 text-sm text-cyan-400 font-medium tracking-widest uppercase">Verified User</p>
+            
+            <div class="mt-8 w-full border-t border-white/10 pt-6">
+              <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-500 mb-4 text-left">Quick Stats</h3>
+              <div class="grid grid-cols-2 gap-3">
+                <div class="rounded-xl bg-white/5 p-3 text-center border border-white/5">
+                  <p class="text-lg font-bold text-emerald-400">12</p>
+                  <p class="text-[10px] uppercase tracking-wider text-slate-400 mt-1">Applications</p>
+                </div>
+                <div class="rounded-xl bg-white/5 p-3 text-center border border-white/5">
+                  <p class="text-lg font-bold text-cyan-400">5</p>
+                  <p class="text-[10px] uppercase tracking-wider text-slate-400 mt-1">Saved Jobs</p>
+                </div>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Main Info / Details Widget -->
+          <article class="flex flex-col rounded-[2.5rem] border border-white/10 bg-slate-900/60 p-8 shadow-2xl shadow-cyan-900/20 backdrop-blur-2xl animate-scale-in" style="animation-delay: 0.2s;">
+            <div class="mb-8 border-b border-white/10 pb-6 flex items-center justify-between">
+               <div>
+                 <p class="text-xs uppercase tracking-widest text-cyan-300">Overview</p>
+                 <h1 class="mt-1 text-3xl font-bold text-white">Account Details</h1>
+               </div>
+               <div class="h-12 w-12 rounded-full bg-cyan-500/10 flex items-center justify-center border border-cyan-500/30">
+                 <svg class="h-6 w-6 text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                 </svg>
+               </div>
+            </div>
+
+            <dl class="grid gap-4 sm:grid-cols-2 flex-grow">
+              <div class="group rounded-2xl border border-white/5 bg-slate-900/80 px-5 py-4 transition-all hover:border-cyan-500/30 hover:bg-slate-800/80 hover:shadow-lg hover:shadow-cyan-900/20 hover:-translate-y-1">
+                <dt class="flex items-center gap-2 text-xs uppercase tracking-widest text-slate-400 mb-2">
+                  <svg class="h-4 w-4 text-cyan-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+                  Email
+                </dt>
+                <dd id="profile-email" class="text-sm font-medium text-slate-200">Loading...</dd>
+              </div>
+              <div class="group rounded-2xl border border-white/5 bg-slate-900/80 px-5 py-4 transition-all hover:border-cyan-500/30 hover:bg-slate-800/80 hover:shadow-lg hover:shadow-cyan-900/20 hover:-translate-y-1">
+                <dt class="flex items-center gap-2 text-xs uppercase tracking-widest text-slate-400 mb-2">
+                  <svg class="h-4 w-4 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" /></svg>
+                  Role
+                </dt>
+                <dd id="profile-role" class="text-sm font-medium text-slate-200 truncate">Loading...</dd>
+              </div>
+              <div class="group rounded-2xl border border-white/5 bg-slate-900/80 px-5 py-4 transition-all hover:border-cyan-500/30 hover:bg-slate-800/80 hover:shadow-lg hover:shadow-cyan-900/20 hover:-translate-y-1 sm:col-span-2">
+                <dt class="flex items-center gap-2 text-xs uppercase tracking-widest text-slate-400 mb-2">
+                  <svg class="h-4 w-4 text-indigo-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" /></svg>
+                  User ID
+                </dt>
+                <dd id="profile-user-id" class="break-words text-sm font-mono text-slate-300">Loading...</dd>
+              </div>
+              <div class="group rounded-2xl border border-white/5 bg-slate-900/80 px-5 py-4 transition-all hover:border-cyan-500/30 hover:bg-slate-800/80 hover:shadow-lg hover:shadow-cyan-900/20 hover:-translate-y-1 sm:col-span-2 flex items-center justify-between">
+                <div>
+                  <dt class="flex items-center gap-2 text-xs uppercase tracking-widest text-slate-400 mb-1">
+                    <svg class="h-4 w-4 text-amber-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+                    Session Token
+                  </dt>
+                  <dd class="text-xs text-slate-500 truncate max-w-xs">Hidden for security</dd>
+                </div>
+                <dd id="profile-session" class="text-sm font-medium text-slate-200">Loading...</dd>
+              </div>
+            </dl>
+
+            <p id="profile-feedback" class="hidden mt-6 rounded-2xl border border-rose-500/30 bg-rose-500/10 px-4 py-3 text-sm text-rose-200" role="alert"></p>
+
+            <section class="mt-8 rounded-2xl border border-rose-500/10 bg-gradient-to-r from-rose-500/5 to-transparent px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+              <div>
+                <h2 class="text-sm font-semibold uppercase tracking-widest text-slate-300">Session Actions</h2>
+                <p class="mt-1 text-sm text-slate-400">Sign out across this device and clear local cache.</p>
+              </div>
+              <button id="profile-logout" type="button" class="group relative overflow-hidden rounded-xl bg-rose-500/90 px-6 py-2.5 text-sm font-semibold text-white transition-all hover:bg-rose-400 hover:shadow-[0_0_20px_rgba(244,63,94,0.4)] whitespace-nowrap">
+                <span class="relative z-10 flex items-center justify-center gap-2">
+                  <svg class="h-4 w-4 transition-transform group-hover:-translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" /></svg>
+                  Secure Logout
+                </span>
+              </button>
+            </section>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <script type="module" src="/src/ui/pages/profile.js"></script>
+  </body>
+</html>

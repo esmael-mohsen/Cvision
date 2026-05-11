@@ -1,0 +1,36 @@
+﻿{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MockAIPayload",
+  "description": "Structure of the JSONB payload stored in applications.ai_analysis",
+  "type": "object",
+  "required": ["match_score", "predicted_level", "strengths", "weaknesses", "analysis_summary"],
+  "properties": {
+    "match_score": {
+      "type": "number",
+      "description": "Overall fit score from 0-100 based on parsed CV vs Job Profile"
+    },
+    "predicted_level": {
+      "type": "string",
+      "description": "The estimated seniority level of the candidate (e.g. Junior, Mid, Senior)"
+    },
+    "strengths": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "List of the candidate's core strengths relevant to the role"
+    },
+    "weaknesses": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "List of the candidate's weaknesses or missing skills for the role"
+    },
+    "analysis_summary": {
+      "type": "string",
+      "description": "A brief AI-generated summary paragraph explaining the score"
+    },
+    "processed_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO8601 Timestamp of when the analysis was completed"
+    }
+  }
+}

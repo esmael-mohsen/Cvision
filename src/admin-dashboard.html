@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | CVision</title>
+</head>
+
+
+<body class="bg-slate-950 text-slate-100 font-sans h-screen overflow-hidden flex selection:bg-amber-500/30">
+    <!-- Background Effects matching admin-login and client index -->
+    <div class="pointer-events-none absolute inset-0 mix-blend-screen z-0" aria-hidden="true">
+        <div class="absolute -top-32 -left-32 h-[600px] w-[600px] rounded-full bg-gradient-to-br from-amber-500/20 to-purple-600/10 blur-[120px] animate-blob"></div>
+        <div class="absolute bottom-[-150px] -right-32 h-[700px] w-[700px] rounded-full bg-gradient-to-tl from-rose-500/20 to-blue-600/10 blur-[130px] animate-blob" style="animation-delay: 2s;"></div><div class="absolute top-1/2 left-1/4 h-[400px] w-[400px] rounded-full bg-emerald-500/5 blur-[100px] animate-blob" style="animation-delay: 4s;"></div>
+        <div class="absolute inset-0 bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:32px_32px]"></div>
+    </div>
+
+    <!-- Modern Dark Admin Sidebar with Glassmorphism -->
+    <aside class="w-64 bg-slate-900/60 border-r border-white/10 shadow-2xl backdrop-blur-2xl flex flex-col justify-between shrink-0 hidden md:flex relative z-10 animate-fade-in">
+        <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-amber-500 to-transparent opacity-50"></div>
+        <div>
+            <div class="h-20 flex items-center px-8 border-b border-white/5">
+                <span class="text-3xl font-black tracking-widest text-transparent bg-clip-text bg-gradient-to-tr from-amber-200 via-rose-300 to-amber-500 flex items-center gap-3 drop-shadow-[0_0_15px_rgba(244,63,94,0.3)]">
+                    <svg class="h-7 w-7 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
+                    Portal
+                </span>
+            </div>
+            <nav class="p-5 space-y-3 mt-4">
+                <a href="/admin-dashboard.html" class="flex items-center gap-3 px-4 py-3.5 rounded-[1.25rem] text-sm font-medium transition-all duration-300 border border-amber-500/40 bg-amber-500/10 text-amber-300 shadow-[0_0_15px_rgba(245,158,11,0.2)] scale-105">
+                    <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/> </svg>
+                    Dashboard
+                </a>
+                <a href="/admin-jobs.html" class="flex items-center gap-3 px-4 py-3.5 rounded-[1.25rem] text-sm font-medium transition-all duration-300 border border-transparent text-slate-400 hover:border-white/10 hover:text-slate-200 hover:bg-slate-800/50 hover:-translate-y-1 hover:shadow-[0_8px_30px_rgba(0,0,0,0.5)]">
+                    <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    Jobs Manager
+                </a>
+                <a href="/admin-applications.html" class="flex items-center gap-3 px-4 py-3.5 rounded-[1.25rem] text-sm font-medium transition-all duration-300 border border-transparent text-slate-400 hover:border-white/10 hover:text-slate-200 hover:bg-slate-800/50 hover:-translate-y-1 hover:shadow-[0_8px_30px_rgba(0,0,0,0.5)]">
+                    <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                    Applications
+                </a>
+                <a href="/admin-users.html" class="flex items-center gap-3 px-4 py-3.5 rounded-[1.25rem] text-sm font-medium transition-all duration-300 border border-transparent text-slate-400 hover:border-white/10 hover:text-slate-200 hover:bg-slate-800/50 hover:-translate-y-1 hover:shadow-[0_8px_30px_rgba(0,0,0,0.5)]">
+                    <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+                    Users
+                </a>
+            </nav>
+        </div>
+        <div class="p-6 border-t border-white/5 bg-slate-950/20">
+            <button id="logout-btn" class="w-full flex items-center justify-center gap-2 px-4 py-3.5 text-sm font-bold text-rose-400 rounded-[1.25rem] border border-rose-500/30 bg-rose-500/10 hover:bg-rose-500/20 hover:text-rose-200 hover:shadow-[0_0_20px_rgba(243,62,100,0.3)] transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-rose-500 focus:ring-offset-2 focus:ring-offset-slate-950 hover:scale-105">
+                <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"/></svg>
+                Sign Out
+            </button>
+        </div>
+    </aside>
+
+    <!-- Main View area -->
+    <div class="flex-1 flex flex-col h-screen overflow-hidden relative z-10">
+        <!-- Modern Floating Topbar -->
+        <header class="h-20 shrink-0 flex items-center justify-between px-8 bg-slate-950/40 backdrop-blur-2xl border-b border-white/5 z-20 sticky top-0 shadow-[0_4px_30px_rgba(0,0,0,0.3)] supports-[backdrop-filter]:bg-slate-950/20">
+            <div class="md:hidden flex items-center">
+                 <span class="text-xl font-bold text-transparent bg-clip-text bg-gradient-to-br from-amber-300 via-rose-300 to-purple-400 tracking-[0.2em] drop-shadow-[0_0_10px_rgba(245,158,11,0.4)]">CVision</span>
+            </div>
+            
+            <div class="hidden md:flex items-center text-xs font-black tracking-widest backdrop-blur-xl rounded-full px-6 py-2.5 border border-white/5 bg-white/5 shadow-[0_4px_20px_rgba(0,0,0,0.2)] uppercase">
+                <span class="text-amber-400 capitalize">dashboard</span> <span class="mx-3 text-white/20">/</span> <span class="text-slate-300">Overview</span>
+            </div>
+
+            <div class="flex items-center gap-5 ml-auto">
+                <div class="h-11 w-11 border border-white/10 bg-gradient-to-tr from-amber-500 to-rose-500 text-white rounded-full flex items-center justify-center font-black shadow-[0_0_20px_rgba(244,63,94,0.4)] cursor-pointer hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(244,63,94,0.6)] hover:border-white/30 text-lg transition-all duration-300">
+                    A
+                </div>
+            </div>
+        </header>
+
+        <!-- Scrollable content area -->
+        <main class="flex-1 overflow-y-auto px-4 py-10 sm:px-10 space-y-10 scroll-smooth pb-24 relative">
+            <div class="animate-slide-up mx-auto max-w-7xl space-y-12">
+
+        <div>
+            <h1 class="text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-br from-white via-slate-200 to-slate-500 tracking-tighter drop-shadow-[0_2px_10px_rgba(255,255,255,0.1)] mb-4 mb-6">Dashboard Overview</h1>
+            <!-- Metrics Grid -->
+            <div id="metrics-container" class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                
+                <div class="relative overflow-hidden rounded-[2rem] border border-white/5 bg-gradient-to-b from-slate-800/40 to-slate-900/60 p-1 shadow-[0_8px_30px_rgb(0,0,0,0.5)] backdrop-blur-xl hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(245,158,11,0.15)] transition-all duration-500 hover:border-white/20 group relative overflow-hidden ring-1 ring-white/5 hover:ring-amber-500/30">
+                    <div class="p-6 relative z-10 flex flex-col justify-center h-full">
+                        <div class="flex items-center">
+                            <div class="absolute -right-4 -top-4 opacity-10 h-32 w-32 bg-cyan-500 blur-2xl rounded-full transition-opacity group-hover:opacity-30">
+                                
+                            </div>
+                            <div class="ml-5 w-0 flex-1">
+                                <dl>
+                                    <dt class="text-xs font-black tracking-widest text-slate-400 uppercase drop-shadow-sm group-hover:text-amber-200 transition-colors">Total Users</dt>
+                                    <dd>
+                                        <div class="text-5xl font-black text-white mt-3 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-br group-hover:from-amber-200 group-hover:to-rose-400 transition-all duration-500 font-sans tracking-tight" id="total-users-count">...</div>
+                                    </dd>
+                                </dl>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative overflow-hidden rounded-[2rem] border border-white/5 bg-gradient-to-b from-slate-800/40 to-slate-900/60 p-1 shadow-[0_8px_30px_rgb(0,0,0,0.5)] backdrop-blur-xl hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(245,158,11,0.15)] transition-all duration-500 hover:border-white/20 group relative overflow-hidden ring-1 ring-white/5 hover:ring-amber-500/30">
+                    <div class="p-6 relative z-10 flex flex-col justify-center h-full">
+                        <div class="flex items-center">
+                            <div class="absolute -right-4 -top-4 opacity-10 h-32 w-32 bg-emerald-500 blur-2xl rounded-full transition-opacity group-hover:opacity-30">
+                                
+                            </div>
+                            <div class="ml-5 w-0 flex-1">
+                                <dl>
+                                    <dt class="text-xs font-black tracking-widest text-slate-400 uppercase drop-shadow-sm group-hover:text-amber-200 transition-colors">Active Jobs</dt>
+                                    <dd>
+                                        <div class="text-5xl font-black text-white mt-3 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-br group-hover:from-amber-200 group-hover:to-rose-400 transition-all duration-500 font-sans tracking-tight" id="total-jobs-count">...</div>
+                                    </dd>
+                                </dl>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative overflow-hidden rounded-[2rem] border border-white/5 bg-gradient-to-b from-slate-800/40 to-slate-900/60 p-1 shadow-[0_8px_30px_rgb(0,0,0,0.5)] backdrop-blur-xl hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(245,158,11,0.15)] transition-all duration-500 hover:border-white/20 group relative overflow-hidden ring-1 ring-white/5 hover:ring-amber-500/30">
+                    <div class="p-6 relative z-10 flex flex-col justify-center h-full">
+                        <div class="flex items-center">
+                            <div class="absolute -right-4 -top-4 opacity-10 h-32 w-32 bg-violet-500 blur-2xl rounded-full transition-opacity group-hover:opacity-30">
+                                
+                            </div>
+                            <div class="ml-5 w-0 flex-1">
+                                <dl>
+                                    <dt class="text-xs font-black tracking-widest text-slate-400 uppercase drop-shadow-sm group-hover:text-amber-200 transition-colors">Total Applications</dt>
+                                    <dd>
+                                        <div class="text-5xl font-black text-white mt-3 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-br group-hover:from-amber-200 group-hover:to-rose-400 transition-all duration-500 font-sans tracking-tight" id="total-applications-count">...</div>
+                                    </dd>
+                                </dl>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative overflow-hidden rounded-[2rem] border border-white/5 bg-gradient-to-b from-slate-800/40 to-slate-900/60 p-1 shadow-[0_8px_30px_rgb(0,0,0,0.5)] backdrop-blur-xl hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(245,158,11,0.15)] transition-all duration-500 hover:border-white/20 group relative overflow-hidden ring-1 ring-white/5 hover:ring-amber-500/30">
+                    <div class="p-6 relative z-10 flex flex-col justify-center h-full">
+                        <div class="flex items-center">
+                            <div class="absolute -right-4 -top-4 opacity-10 h-32 w-32 bg-amber-500 blur-2xl rounded-full transition-opacity group-hover:opacity-30">
+                                
+                            </div>
+                            <div class="ml-5 w-0 flex-1">
+                                <dl>
+                                    <dt class="text-xs font-black tracking-widest text-slate-400 uppercase drop-shadow-sm group-hover:text-amber-200 transition-colors">Uploaded CVs</dt>
+                                    <dd>
+                                        <div class="text-5xl font-black text-white mt-3 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-br group-hover:from-amber-200 group-hover:to-rose-400 transition-all duration-500 font-sans tracking-tight" id="total-cvs-count">...</div>
+                                    </dd>
+                                </dl>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <section class="space-y-5" aria-label="Live analytics charts">
+            <div class="flex flex-col gap-3 rounded-[2rem] border border-white/5 bg-slate-900/40 p-5 backdrop-blur-xl sm:flex-row sm:items-center sm:justify-between">
+                <div>
+                    <h2 class="text-2xl font-black tracking-tight text-white">Live Analytics</h2>
+                    <p class="mt-1 text-sm text-slate-400">Auto-refreshed operational charts for application flow and job lifecycle.</p>
+                </div>
+                <div class="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs font-bold uppercase tracking-widest text-slate-300">
+                    Last update: <span id="dashboard-last-updated" class="text-amber-300">--</span>
+                </div>
+            </div>
+
+            <div id="dashboard-charts-error" class="hidden rounded-2xl border border-rose-500/30 bg-rose-500/10 px-4 py-3 text-sm text-rose-200"></div>
+
+            <div class="grid grid-cols-1 gap-6 xl:grid-cols-3">
+                <article class="rounded-[2rem] border border-white/5 bg-gradient-to-b from-slate-800/40 to-slate-900/60 p-6 shadow-[0_8px_30px_rgb(0,0,0,0.5)] ring-1 ring-white/5 backdrop-blur-xl xl:col-span-2">
+                    <div class="flex items-center justify-between gap-3">
+                        <h3 class="text-lg font-black tracking-wide text-white">Applications Status Mix</h3>
+                        <span id="applications-status-total" class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-black uppercase tracking-widest text-slate-300">0 total</span>
+                    </div>
+                    <div id="applications-status-bars" class="mt-6 grid gap-4"></div>
+                </article>
+
+                <article class="rounded-[2rem] border border-white/5 bg-gradient-to-b from-slate-800/40 to-slate-900/60 p-6 shadow-[0_8px_30px_rgb(0,0,0,0.5)] ring-1 ring-white/5 backdrop-blur-xl">
+                    <h3 class="text-lg font-black tracking-wide text-white">Jobs Lifecycle Breakdown</h3>
+                    <div class="mt-6 grid justify-items-center gap-5">
+                        <div class="relative h-52 w-52">
+                            <div id="jobs-state-donut" class="h-full w-full rounded-full border border-white/10 bg-slate-800"></div>
+                            <div class="absolute inset-[22%] flex items-center justify-center rounded-full border border-white/10 bg-slate-950/90 text-center shadow-inner">
+                                <div>
+                                    <p id="jobs-state-total" class="text-3xl font-black text-white">0</p>
+                                    <p class="text-[10px] font-black uppercase tracking-widest text-slate-400">jobs</p>
+                                </div>
+                            </div>
+                        </div>
+                        <ul id="jobs-state-legend" class="w-full space-y-2"></ul>
+                    </div>
+                </article>
+            </div>
+
+            <article class="rounded-[2rem] border border-white/5 bg-gradient-to-b from-slate-800/40 to-slate-900/60 p-6 shadow-[0_8px_30px_rgb(0,0,0,0.5)] ring-1 ring-white/5 backdrop-blur-xl">
+                <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                    <h3 class="text-lg font-black tracking-wide text-white">Applications Trend (Last 7 Days)</h3>
+                    <span id="applications-trend-summary" class="text-xs font-black uppercase tracking-widest text-slate-400">No activity yet</span>
+                </div>
+                <div id="applications-trend-wrapper" class="mt-6 w-full overflow-x-auto rounded-2xl border border-white/10 bg-slate-950/40 p-3 sm:p-4">
+                    <svg id="applications-trend-svg" viewBox="0 0 720 250" class="h-[250px] w-full" role="img" aria-label="Applications trend chart"></svg>
+                    <div id="applications-trend-labels" class="mt-3 grid grid-cols-7 gap-2 text-center text-[10px] font-black uppercase tracking-wider text-slate-500"></div>
+                </div>
+            </article>
+        </section>
+    
+
+
+        
+
+    </div>
+    
+
+            </div>
+        </main>
+    </div>
+    <script type="module" src="/src/admin/dashboard.js"></script>
+</body>
+
+
+</html>

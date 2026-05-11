@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "benchmark:sc003": "node scripts/sc003-server-benchmark.mjs"
+  },
+  "dependencies": {
+    "uuid": "^13.0.0"
+  }
+}

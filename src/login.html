@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | CVision</title>
+  </head>
+  <body class="bg-slate-950 text-slate-100 selection:bg-cyan-500/30">
+    <main class="relative min-h-screen overflow-hidden flex items-center justify-center p-4 sm:p-8">
+      <!-- Background Effects -->
+      <div class="pointer-events-none absolute inset-0 mix-blend-screen" aria-hidden="true">
+        <div class="absolute -top-20 -left-20 h-[500px] w-[500px] rounded-full bg-cyan-500/10 blur-[120px] animate-blob"></div>
+        <div class="absolute bottom-[-100px] right-[-100px] h-[500px] w-[500px] rounded-full bg-emerald-500/10 blur-[120px] animate-blob" style="animation-delay: 2s;"></div>
+        <div class="absolute inset-0 bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:32px_32px]"></div>
+      </div>
+
+      <div class="relative z-10 w-full max-w-5xl flex flex-col lg:flex-row overflow-hidden rounded-[2.5rem] border border-white/10 bg-slate-900/60 shadow-2xl shadow-cyan-900/20 backdrop-blur-2xl animate-fade-in">
+        
+        <!-- Left Side: Graphical Display (Hidden on smaller screens) -->
+        <div class="hidden lg:flex w-1/2 flex-col justify-between bg-gradient-to-br from-cyan-900/40 to-slate-900 p-12 relative overflow-hidden border-r border-white/5">
+          <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiM5QzkyQUMiIGZpbGwtb3BhY2l0eT0iMC4wNSI+PHBhdGggZD0iTTM2IDM0djIwaC0ydi0yMEgzNHYyMGgtMnYtMjBINzVWMTBINXYyNEgzdjIwSDFWMTRoNHYyMGg0vMjB2LTJoMTRWMTRoNHYyMGg0VjE0aDR2MjBoNHYtMmg0VjE0aDR2MjBoNHoiLz48L2c+PC9nPjwvc3ZnPg==')] hover:opacity-50 transition-opacity duration-1000"></div>
+          
+          <div class="relative z-10">
+            <a href="/index.html" class="group flex items-center gap-3 w-fit">
+               <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-cyan-400 to-emerald-400 shadow-lg shadow-cyan-500/20 transition-all duration-300 group-hover:scale-105 group-hover:rotate-3">
+                 <svg class="h-7 w-7 text-slate-950" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg>
+               </div>
+               <span class="text-2xl font-bold tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-emerald-300">CVision</span>
+            </a>
+            
+            <div class="mt-16 animate-slide-up" style="animation-delay: 0.2s;">
+              <div class="inline-flex items-center rounded-full border border-cyan-500/30 bg-cyan-500/10 px-4 py-1.5 text-sm text-cyan-300 backdrop-blur-md mb-6 shadow-[0_0_15px_rgba(6,182,212,0.15)]">
+                <span class="flex h-2 w-2 rounded-full bg-cyan-400 mr-3 animate-pulse"></span>
+                Secure Workspace
+              </div>
+              <h2 class="text-4xl font-bold leading-tight text-white mb-6">Experience the future of hiring workflows.</h2>
+              <p class="text-lg text-slate-400 leading-relaxed max-w-md">Login to your centralized dashboard. Review candidate profiles, organize teams, and accelerate your recruitment pipelines gracefully.</p>
+            </div>
+          </div>
+          
+          <div class="relative z-10 animate-slide-up" style="animation-delay: 0.4s;">
+            <!-- Dummy skeleton representing the dashboard -->
+            <div class="w-full rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-md shadow-2xl transform rotate-2 hover:rotate-0 transition-transform duration-500">
+               <div class="flex items-center gap-3 border-b border-white/5 pb-3">
+                 <div class="h-8 w-8 rounded-full bg-cyan-500/20"></div>
+                 <div class="h-4 w-24 rounded bg-slate-700"></div>
+               </div>
+               <div class="mt-4 space-y-3">
+                 <div class="h-3 w-3/4 rounded bg-slate-800"></div>
+                 <div class="h-3 w-1/2 rounded bg-slate-800"></div>
+                 <div class="h-3 w-5/6 rounded bg-slate-800"></div>
+               </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: Form -->
+        <div class="w-full lg:w-1/2 p-8 sm:p-12 lg:p-16 flex flex-col justify-center bg-slate-950 relative">
+          <!-- Mobile Logo (hidden on lg) -->
+          <div class="flex lg:hidden mb-10 justify-center animate-slide-up">
+            <a href="/index.html" class="group flex items-center gap-3">
+               <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-cyan-400 to-emerald-400 shadow-lg shadow-cyan-500/20">
+                 <svg class="h-6 w-6 text-slate-950" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg>
+               </div>
+               <span class="text-xl font-bold tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-emerald-300">CVision</span>
+            </a>
+          </div>
+
+          <div class="mx-auto w-full max-w-sm">
+            <header class="mb-10 text-center animate-slide-up" style="animation-delay: 0.1s;">
+              <h1 class="text-3xl font-bold text-white mb-2">Welcome back</h1>
+              <p class="text-slate-400">Enter your credentials to access your account.</p>
+            </header>
+
+            <form id="login-form" class="space-y-6" novalidate>
+              <div class="space-y-2 peer-focus-within:text-cyan-400 animate-slide-up" style="animation-delay: 0.2s;">
+                <label for="email" class="block text-sm font-medium text-slate-300 transition-colors">Email address</label>
+                <div class="relative group">
+                  <div class="absolute inset-y-0 left-0 flex items-center pl-4 text-slate-500 group-focus-within:text-cyan-400 transition-colors">
+                    <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 12a4 4 0 10-8 0 4 4 0 008 0zm0 0v1.5a2.5 2.5 0 005 0V12a9 9 0 10-9 9m4.5-1.206a8.959 8.959 0 01-4.5 1.207" /></svg>
+                  </div>
+                  <input id="email" name="email" type="email" autocomplete="email" required class="block w-full rounded-2xl border border-slate-700 bg-slate-900/50 py-3.5 pl-12 pr-4 text-sm text-white placeholder-slate-500 outline-none transition-all focus:border-cyan-400/50 focus:bg-slate-800 focus:ring-2 focus:ring-cyan-400/20 hover:border-slate-600" placeholder="you@example.com" />
+                </div>
+              </div>
+
+              <div class="space-y-2 peer-focus-within:text-cyan-400 animate-slide-up" style="animation-delay: 0.3s;">
+                <div class="flex items-center justify-between">
+                  <label for="password" class="block text-sm font-medium text-slate-300 transition-colors">Password</label>
+                </div>
+                <div class="relative group">
+                  <div class="absolute inset-y-0 left-0 flex items-center pl-4 text-slate-500 group-focus-within:text-cyan-400 transition-colors">
+                    <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
+                  </div>
+                  <input id="password" name="password" type="password" autocomplete="current-password" minlength="6" required class="block w-full rounded-2xl border border-slate-700 bg-slate-900/50 py-3.5 pl-12 pr-4 text-sm text-white placeholder-slate-500 outline-none transition-all focus:border-cyan-400/50 focus:bg-slate-800 focus:ring-2 focus:ring-cyan-400/20 hover:border-slate-600" placeholder="••••••••" />
+                </div>
+              </div>
+
+              <div class="animate-slide-up" style="animation-delay: 0.4s;">
+                <p id="login-feedback" class="hidden rounded-2xl border border-rose-500/30 bg-rose-500/10 px-4 py-3.5 text-sm text-rose-300 shadow-sm flex items-start gap-3" role="alert" aria-live="polite">
+                  <svg class="h-5 w-5 flex-shrink-0 text-rose-400" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd" /></svg>
+                  <span class="error-text mt-0.5"></span>
+                </p>
+
+                <button id="login-submit" type="submit" class="group relative mt-4 inline-flex w-full items-center justify-center overflow-hidden rounded-2xl bg-gradient-to-r from-cyan-500 to-emerald-500 px-8 py-4 font-bold text-slate-950 transition duration-300 hover:scale-[1.02] hover:shadow-[0_0_25px_rgba(6,182,212,0.4)] disabled:pointer-events-none disabled:opacity-70">
+                  <span class="absolute inset-0 bg-white/20 opacity-0 transition-opacity duration-300 group-hover:opacity-100"></span>
+                  <span class="absolute right-0 -mt-12 h-32 w-8 translate-x-12 rotate-12 bg-white opacity-40 transition-all duration-1000 ease-out group-hover:-translate-x-96"></span>
+                  <span class="relative btn-text">Sign in to workspace</span>
+                </button>
+              </div>
+            </form>
+
+            <div class="mt-10 text-center animate-slide-up" style="animation-delay: 0.5s;">
+              <p class="text-sm text-slate-400">
+                New to CVision? 
+                <a href="/signup.html" class="font-medium text-cyan-400 transition-colors hover:text-emerald-300 hover:underline underline-offset-4 ml-1">Create an account</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script type="module" src="/src/ui/pages/login.js"></script>
+    <script>
+      // Small patch to UI logic without changing the JS module
+      const fb = document.getElementById('login-feedback');
+      const errText = fb.querySelector('.error-text');
+      Object.defineProperty(fb, 'textContent', {
+        set(val) { errText.textContent = val; },
+        get() { return errText.textContent; }
+      });
+      const btn = document.getElementById('login-submit');
+      const btnText = btn.querySelector('.btn-text');
+      Object.defineProperty(btn, 'textContent', {
+        set(val) { btnText.textContent = val; },
+        get() { return btnText.textContent; }
+      });
+    </script>
+  </body>
+</html>

@@ -1,50 +1,59 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+Version: 0.0.0 -> 1.0.0
+Modified Principles:
+  - [PRINCIPLE_1_NAME] -> Stable Adapter Pattern & Phased Integration
+  - [PRINCIPLE_2_NAME] -> Mock-Driven Backend First
+  - [PRINCIPLE_3_NAME] -> Strict Access Control & Role Segregation
+  - [PRINCIPLE_4_NAME] -> Strict MVP Scope Limitation
+Removed Principles:
+  - [PRINCIPLE_5_NAME] -> Removed (not applicable)
+Updated Sections:
+  - Added "Architecture Constraints"
+  - Added "Delivery Phases"
+Templates Updated:
+  - ✅ spec-template.md verified (No mandatory sections removed, MVP scope aligns with independent feature slices)
+  - ✅ plan-template.md verified (Constitution check aligns with adapter-based architecture)
+  - ✅ tasks-template.md verified (Tasks can be categorized by Frontend/Backend/AI Mock domains)
+-->
+# CVision Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Stable Adapter Pattern & Phased Integration
+The system architecture MUST isolate AI functionality. The frontend and backend MUST NOT depend directly on hardcoded AI logic. All AI integration MUST go through a single abstraction/adapter layer to ensure the transition from the mock AI service to the real FastAPI-based AI service requires minimal code changes.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Mock-Driven Backend First
+Because the real AI model evaluation takes longer, development MUST utilize a mock AI API with a stable response contract. This ensures frontend and backend delivery is never blocked by AI completion. The mocked AI must simulate real response behavior (match_score, predicted_level, strengths, weaknesses, ranking_score).
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Strict Access Control & Role Segregation
+The platform supports exactly two actor types (User, Admin). Role boundaries are absolute: Users can apply and view jobs; Admins can manage jobs, view applications, and see AI analysis results. Users MUST NEVER see AI assessment matching or other candidates' data. All critical actions MUST be logged (Audit Logging).
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Strict MVP Scope Limitation
+The project is a one-month MVP with constrained scope. Multi-company support, candidate-visible results, complex HR workflows, notifications, real-time chat, and payment systems are permanently out-of-scope for this phase. Development MUST NOT exceed these boundaries.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+## Architecture Constraints
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+The technology stack is restricted to:
+- **Frontend**: HTML, Tailwind CSS, JavaScript.
+- **Backend Platform**: Supabase Auth, DB, and Storage.
+- **AI Layer / Integration**: Adapter pattern connecting to a Mock API now, swapping to real FastAPI later.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Delivery Phases
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+The project flow MUST be enforced as:
+1. Core foundations & Architecture
+2. Authentication & Protected Routes
+3. User Flow (Browsing & Applications)
+4. Admin Flow (Management & Results)
+5. Storage & Processing Pipeline
+6. Mock AI Integration
+7. Audit Logging
+8. AI Integration Readiness (centralizing config)
+9. Testing / Final Stabilization
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+Amendments require documentation, approval, and migration plans for dependent layers. All Pull Requests MUST be reviewed for strict adherence to the MVP scope, proper role isolation, and ensuring AI logic remains decoupled in its adapter.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-04-08 | **Last Amended**: 2026-04-08
